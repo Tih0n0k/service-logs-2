@@ -1,0 +1,7 @@
+log = open('/home/pi/.ros/log/4435003c-34dc-11f1-9bd8-88a29e6c9104/voice_nav_node-3.log', encoding='utf-8')
+couter=0 
+for line in log:
+    if "осмотрись" in line:
+        couter +=1 
+print(couter)
+
